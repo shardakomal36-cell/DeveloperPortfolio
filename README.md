@@ -122,9 +122,5 @@ cd ~/DeveloperPortfolio/ShellScripts
 ## Connect With Me
 
 - **GitHub:** [Komal Sharda](https://github.com/shardakomal36-cell)
-- **LinkedIn:** [My LinkedIn Profile](
 
-## Profiles
-
-- GitHub: https://github.com/shardakomal36-cell
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/komal-sharda-16a774432)
